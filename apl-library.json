@@ -1,0 +1,20 @@
+{
+  "name": "whylabs_client",
+  "package": "whylabs-client",
+  "version": "1.0.0",
+  "title": "مكتبة whylabs_client للغة APL",
+  "description": "مكتبة whylabs_client للغة APL. كلمات عربية للغة APL تلف حزمة whylabs_client.",
+  "entry": "whylabs_client_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "whylabs-client"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "whylabs_client"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-whylabs_client"
+}
